@@ -32,6 +32,16 @@ export interface CommunityBenefit {
   description: string;
 }
 
+export interface CourseModule {
+  id: string;
+  sectionLabel: string;
+  title: string;
+  topics: string[];
+  description: string;
+  image: string;
+  imageAlt: string;
+}
+
 export interface CourseItem {
   id: string;
   duration: string;
@@ -151,6 +161,59 @@ export const COMMUNITY_BENEFITS: CommunityBenefit[] = [
     title: "خصومات حجز مبكر",
     description:
       "أولوية التسجيل وخصومات خاصة لأعضاء الجروب في الدورات المعتمدة.",
+  },
+];
+
+export const EMERGENCY_COURSE_MODULES: CourseModule[] = [
+  {
+    id: "module-1",
+    sectionLabel: "القسم 1",
+    title: "أساسيات التدخل السريع",
+    topics: ["مبادئ الإسعافات الأولية", "التقييم الأولي للمصاب"],
+    description:
+      "كيف تؤمّن محيط الحادث وتفحص درجة الوعي والتنفس وتبدأ التدخل الأولي بثبات وهدوء لحين وصول الإسعاف.",
+    image: "/Images/Course_Section_1.jpg",
+    imageAlt: "القسم 1: أساسيات التدخل السريع — مبادئ الإسعافات الأولية والتقييم الأولي للمصاب",
+  },
+  {
+    id: "module-2",
+    sectionLabel: "القسم 2",
+    title: "طوارئ التنفس والقلب",
+    topics: ["الإنعاش القلبي الرئوي (CPR)", "الغصة (الاختناق)"],
+    description:
+      "خطوات الإنعاش القلبي الرئوي الصحيحة، والتعامل الفوري مع حالات الغصة وانسداد مجرى التنفس للكبار والأطفال.",
+    image: "/Images/Course_Section_2.jpg",
+    imageAlt: "القسم 2: طوارئ التنفس والقلب — الإنعاش القلبي الرئوي (CPR) والغصة (الاختناق)",
+  },
+  {
+    id: "module-3",
+    sectionLabel: "القسم 3",
+    title: "التعامل مع الإصابات (Trauma)",
+    topics: ["إسعاف الجروح والنزيف", "تثبيت الكسور والخلع"],
+    description:
+      "إيقاف النزيف بالضغط المباشر وتضميد الجروح بطريقة آمنة، وتثبيت الكسور والخلع دون التسبب في مضاعفات.",
+    image: "/Images/Course_Section_3.jpg",
+    imageAlt: "القسم 3: التعامل مع الإصابات (Trauma) — إسعاف الجروح والنزيف وتثبيت الكسور والخلع",
+  },
+  {
+    id: "module-4",
+    sectionLabel: "القسم 4",
+    title: "الحالات الطبية الطارئة",
+    topics: ["السكتة الدماغية", "غيبوبة السكر وفقدان الوعي"],
+    description:
+      "التعرّف المبكر على علامات السكتة الدماغية، والتمييز بين غيبوبة السكر وحالات الإغماء مع التصرف السليم في الدقائق الأولى.",
+    image: "/Images/Course_Section_4.jpg",
+    imageAlt: "القسم 4: الحالات الطبية الطارئة — السكتة الدماغية وغيبوبة السكر وفقدان الوعي",
+  },
+  {
+    id: "module-5",
+    sectionLabel: "القسم 5",
+    title: "الطوارئ البيئية والسموم",
+    topics: ["التسمم واللدغات", "ضربات الشمس والإجهاد الحراري"],
+    description:
+      "الإجراءات الإسعافية الأولية لحالات التسمم واللدغات، وطرق التبريد الآمنة والتعامل مع ضربات الشمس والإجهاد الحراري.",
+    image: "/Images/Course_Section_5.jpg",
+    imageAlt: "القسم 5: الطوارئ البيئية والسموم — التسمم واللدغات وضربات الشمس والإجهاد الحراري",
   },
 ];
 

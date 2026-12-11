@@ -1,5 +1,6 @@
 import { BlogSection } from "@/components/BlogSection";
 import { CoursesSection } from "@/components/CoursesSection";
+import { EmergencyCourseSection } from "@/components/EmergencyCourseSection";
 import { FaqSection } from "@/components/FaqSection";
 import { FloatingWhatsAppButton } from "@/components/FloatingWhatsAppButton";
 import { Footer } from "@/components/Footer";
@@ -15,6 +16,7 @@ export default function HomePage() {
       <Navbar />
       <main id="top" className="flex-1">
         <HeroSection />
+        <EmergencyCourseSection />
         <StatsSection />
         <BlogSection />
         <WhatsAppCommunitySection />

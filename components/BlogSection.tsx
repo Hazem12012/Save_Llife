@@ -6,7 +6,7 @@ export function BlogSection() {
   return (
     <section
       id="blog"
-      className="py-section-sm md:py-section-lg bg-light-surface">
+      className="py-section-sm md:py-section-lg bg-light-surface-container-low">
       <div className="max-w-7xl mx-auto px-gutter-md md:px-page-margin flex flex-col gap-gutter-xl">
         <div className="flex flex-col md:flex-row md:items-end justify-between gap-gutter-md">
           <div className="flex flex-col gap-gutter-sm">

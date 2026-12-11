@@ -44,22 +44,22 @@ export function HeroSection() {
               <AiFillHeart />
             </span>
             <span className="font-body text-label-sm">
-              توعية طبية مجانية وتدريب عملي معتمد
+              توعية بالحالات الطبية الطارئة
             </span>
           </span>
-
           <h1 className="font-headline text-display-lg-mobile md:text-display-lg text-deep-navy text-balance">
-            في الحالات الطارئة.. أول{" "}
-            <span className="text-emergency-red tabular-nums">5</span> دقائق
-            بتفرق بين الحياة والموت. هل أنت مستعد؟
+            في الحالات الطبية الطارئة.. أول لحظات هي اللحظات الفارقة بين الحياة
+            والموت! هل أنت مستعد؟
           </h1>
-
           <p className="font-body text-body-lg text-deep-teal max-w-prose text-pretty">
-            نساعدك على حماية أسرتك من خلال أدلة إسعافات أولية مجانية ومبسّطة،
-            ودورات تدريبية عملية معتمدة تمنحك الثقة والقدرة على التصرف الصحيح
-            قبل وصول سيارة الإسعاف.
+            <span className="font-body text-body-lg text-deep-teal max-w-prose text-pretty">
+              الحالات الطبية الطارئة قد تحدث في أي لحظة، و معرفتك بالمعلومات
+              الصحية قد تساعد في إنقاذ حياة من تحب.{" "}
+            </span>
+            تعلّم كيفية التعرّف على أنواع الحالات الطبية الطارئة، وفهم علاماتها،
+            والتصرف الصحيح عند حدوثها، وتجنب الأخطاء الشائعة التي قد تعرّض حياة
+            من تحب للخطر.
           </p>
-
           <div className="flex flex-wrap items-center gap-gutter-md pt-gutter-xs">
             <a
               href="#whatsapp-community"
@@ -68,7 +68,7 @@ export function HeroSection() {
                 <MdOutlineChat />
               </span>
               <span className="font-headline text-label-lg">
-                انضم مجاناً لمجتمع الإسعافات الأولية على واتساب
+                احجز مكانك في الويبينار المجاني للحالات الطبية الطارئة{" "}
               </span>
             </a>
 
@@ -86,7 +86,7 @@ export function HeroSection() {
         <div className="lg:col-span-5">
           <div className="relative rounded-2xl bg-light-surface-container-lowest p-gutter-sm border border-sky-blue shadow-md">
             <Image
-              src="/Images/Hero.jpg"
+              src="/Images/Hero.jpeg"
               alt="أم تحتضن وتطمئن طفلتها في موقف إسعافات أولية دافئ"
               width={512}
               height={382}
@@ -95,7 +95,6 @@ export function HeroSection() {
             />
             {/* Floating Medical Reassurance Pill */}
             <div className="absolute -bottom-4 right-gutter-md bg-light-surface-container-lowest border border-sand-gold rounded-full px-gutter-md py-gutter-xs shadow-sm flex items-center gap-gutter-xs">
-
               <span className="text-emergency-red text-title-md">
                 <BsFillBagPlusFill />
               </span>
